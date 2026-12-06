@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Gekkou no Carnevale English Patch" width="1000">
+  <img src="banner.png" alt="Gekkou no Carnevale English Patch" width="1000">
 </p>
 
 # Gekkou no Carnevale English Patch
